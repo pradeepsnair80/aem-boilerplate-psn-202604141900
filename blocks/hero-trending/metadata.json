@@ -1,0 +1,39 @@
+{
+  "variantName": "hero-trending",
+  "baseBlock": "hero",
+  "version": "1.0.0",
+  "created": "2026-04-14T16:19:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://wknd-trendsetters.site",
+    "originPage": "homepage hero section",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "homepage-hero",
+    "imagePattern": "multi-image"
+  },
+  "contentPattern": {
+    "structure": "heading + subheading + 2 CTAs + 3 images",
+    "buttonCount": 2,
+    "imageCount": 3
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "homepage hero sections",
+      "landing pages with multiple images",
+      "marketing pages with CTAs"
+    ],
+    "notSuitableFor": [
+      "simple text-only heroes",
+      "single background image heroes",
+      "dark overlay banner sections"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-04-14T16:19:00.000Z"
+  }
+}
